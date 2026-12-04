@@ -4,7 +4,7 @@ Cuadernillo de actividades de **Base de Datos II** (6.º año)
 
 **Prof. Nicolás A. Cussi**
 
-👉 **Entrá acá:** https://prof-nkocussi.github.io/App-Web-Base-de-Datos-2/
+👉 **Entrá acá:** https://prof-nkocussi.github.io/app-bases-de-datos-2/
 
 ## Qué es
 
